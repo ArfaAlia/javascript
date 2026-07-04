@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration form</title>
+       <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body >
+    <div class="container py-5">
+        <div class="card show-lg border-0">
+            <div class="card-header bg-primary text-white text-center py-3">
+                <h2 class="fa-bold">Student Registration Form</h2>
+            </div>
+
+            <div class="card-body">
+                <form id="studentForm">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label fw-semibold">
+                                Full Name
+                            </label>
+
+                            <input 
+                                type="text"
+                                id="fullName"
+                                class="form-control"
+                                placeholder="Enter full name">
+                                <small id="nameError" class="text-danger"></small>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label fw-semibold">
+                                Email Address
+                            </label>
+
+                            <input 
+                                type="email"
+                                id="email"
+                                class="form-control"
+                                placeholder="Enter Email">
+                                <small id="emailError" class="text-danger"></small>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label fw-semibold">
+                                Phone Number
+                            </label>
+
+                            <input 
+                                type="text"
+                                id="phone"
+                                class="form-control"
+                                placeholder="03xxxxxxxxx">
+                                <small id="phoneError" class="text-danger"></small>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label fw-semibold">
+                                Course Name
+                            </label>
+
+                            <input 
+                                type="text"
+                                id="course"
+                                class="form-control"
+                                placeholder="Enter course name">
+                                <small id="courseError" class="text-danger"></small>
+                        </div>
+
+                        <div class="txt-center mt-3">
+
+                            <button
+                                type="submit"
+                                id="submitBtn"
+                                class="btn btn-primary px-5">
+                            
+                                Regester Student
+
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+
+        <div class="card shadow-lg border-0 mt-5">
+
+            <div class="card-header bg-primary text-white text-center py-3">
+                <h3 class="fw-bold mb-0">
+                    Registered Students
+                </h3>
+            </div>
+
+            <div class="card-body">
+
+                <div class="table-responsive">
+
+                    <table class="table table-bordered table-hover table-striped text-center align-middle">
+
+                        <thead class="table-primary">
+
+                            <tr>
+                                <th>#</th>
+                                <th>Full Name</th>
+                                <th>Email</th>
+                                <th>Phone</th>
+                                <th>Course</th>
+                                <th>Action</th>
+                            </tr>
+
+                            
+                        </thead>
+
+                        <tbody id="studentTable">
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
